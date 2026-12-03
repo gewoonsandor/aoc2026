@@ -29,7 +29,7 @@ def partb(data):
     raise NotImplementedError("Part b is not yet implemented")
 
 
-if __name__ == "-__main__":
+if __name__ == "__main__":
     load_data()
 
     data = parse_data()
